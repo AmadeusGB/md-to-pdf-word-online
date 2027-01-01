@@ -92,6 +92,8 @@ curl -F "file=@report.md" -F 'options={"formats":["pdf","docx"]}' \
 
 The reply lists download links for each file. Python and other examples: [HTTP API](https://mdpdfword.com/http-api/).
 
+[Bin Guo · Project notes](https://guobin.wanliline.com/en/projects/document-tools/) · [郭斌的文档转换项目记录](https://guobin.wanliline.com/projects/document-tools/)
+
 ## Feedback
 
 This repository holds the public documentation and is where you can **report problems and suggest improvements**. The converter's source code is not published here.
